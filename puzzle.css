@@ -1,0 +1,54 @@
+/* --- 恢復瀏覽器預設樣式，取消 Bootstrap reboot 的重設 --- */
+div.container {
+  max-width: none !important;
+  width: calc(100% - 360px);
+  background: #fefefe;
+  padding: 20px 40px 40px;
+  min-height: calc(100vh - 216px);
+  margin: 0;
+}
+
+*, ::before, ::after {
+  box-sizing: content-box !important;
+}
+
+body {
+  font-family: inherit !important;
+  font-size: medium !important;
+  font-weight: normal !important;
+  line-height: normal !important;
+  color: #212529 !important;
+  text-align: inherit !important;
+  background-color: #e8f0ec !important;
+  -webkit-text-size-adjust: 100% !important;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0) !important;
+}
+
+/* 圖片 */
+/* .puzzle-image {
+  width: 100%; 
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  max-width: 80%;
+  height: auto;
+} */
+
+.puzzle-mask {
+  position: absolute;
+  /* width: 20%;
+  height: 33.3%; */
+  cursor: pointer;
+  background: rgba(40, 40, 40, 0.95) ;
+  border: 1px solid rgba(255, 255, 255, 0.4) ;
+  transition: background-color 0.3s ease;
+}
+
+.puzzle-mask:hover {
+  background: rgba(255, 255, 0, 0.2);
+}
+
+/* Modal 修飾 */
+.modal-content {
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
